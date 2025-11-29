@@ -1,7 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
 
-
-
 * {
      padding: 0%;
      margin: 0%;
@@ -33,7 +31,6 @@ body {
           align-items: flex-end;
 }
 
-
 img {
       height: 160px;
       width: 160px;
@@ -51,7 +48,7 @@ img {
 .third {
          height: 100px;
          margin-top: 40px;
-         margin-bottom: 25px;
+         /* margin-bottom: 25px; */
 }
 
 h1 {
@@ -103,7 +100,6 @@ button:hover {
 
 .footer {
           font-size: 20px;
-          
 }
 
 .footer p {
@@ -118,8 +114,8 @@ button:hover {
      color: #4267B2; 
 }
 
-#n {
-     color: #1EA1F2;
+#n { 
+     color: #111111;
 }
 
 #b {
@@ -127,9 +123,5 @@ button:hover {
 }
 
 #v {
-      color: #FF0000;
+      color: #0A66C2;
 }
-
-/* a {
-     scroll-initial-target: ;
-} */
